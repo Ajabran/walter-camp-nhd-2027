@@ -7,6 +7,41 @@
 
 <title>Walter Camp | NHD 2027</title>
 
+.source-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.source-card {
+  background: #e8e1d5;
+  border: 1px solid #b9ae9b;
+}
+
+.source-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background: #d4ccbd;
+  display: block;
+}
+
+.source-info {
+  padding: 22px;
+}
+
+.source-info h3 {
+  color: #852d2d;
+  margin-top: 0;
+}
+
+@media(max-width: 650px) {
+  .source-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
 <style>
 * {
   box-sizing: border-box;
@@ -231,73 +266,77 @@ footer {
 </section>
 
 <section id="impact">
-  <div class="kicker">03 · IMPACT AND CHANGE</div>
-  <h2>A Lasting Influence</h2>
+ 
+<section id="primary-sources">
+
+  <div class="kicker">PRIMARY SOURCE EVIDENCE</div>
+
+  <h2>History Through Original Evidence</h2>
 
   <p>
-    Explain how Camp's contributions influenced college
-    football, the organization of the sport, and its
-    development in American society.
+    These historical images provide firsthand visual
+    evidence related to the development of American
+    football and Walter Camp's historical period.
   </p>
 
-  <div class="quote">
-    Insert a verified quotation from one of your
-    primary sources here. Include its citation.
+  <div class="source-gallery">
+
+    <article class="source-card">
+      <img
+        src="images/primary-source-1.jpg"
+        alt="First historical primary source">
+
+      <div class="source-info">
+        <h3>Primary Source One</h3>
+
+        <p>
+          Describe what this image shows.
+          Explain when it was created and
+          who created it.
+        </p>
+
+        <p>
+          <strong>Historical significance:</strong>
+          Explain what this image reveals about
+          Walter Camp or football history.
+        </p>
+
+        <p class="caption">
+          Creator: [Name]<br>
+          Date: [Date]<br>
+          Collection: [Archive or website]
+        </p>
+      </div>
+    </article>
+
+    <article class="source-card">
+      <img
+        src="images/primary-source-2.jpg"
+        alt="Second historical primary source">
+
+      <div class="source-info">
+        <h3>Primary Source Two</h3>
+
+        <p>
+          Describe what this image shows.
+          Explain when it was created and
+          who created it.
+        </p>
+
+        <p>
+          <strong>Historical significance:</strong>
+          Explain how this image supports
+          your historical argument.
+        </p>
+
+        <p class="caption">
+          Creator: [Name]<br>
+          Date: [Date]<br>
+          Collection: [Archive or website]
+        </p>
+      </div>
+    </article>
+
   </div>
 
-  <p>
-    Explain why this historical change mattered.
-    Connect your evidence to the NHD theme.
-  </p>
 </section>
-
-<section id="timeline">
-  <div class="kicker">04 · HISTORICAL RECORD</div>
-  <h2>Important Dates</h2>
-
-  <div class="timeline-item">
-    <strong>1859</strong>
-    <p>Walter Camp is born in New Britain, Connecticut.</p>
-  </div>
-
-  <div class="timeline-item">
-    <strong>1876</strong>
-    <p>Camp enters Yale University.</p>
-  </div>
-
-  <div class="timeline-item">
-    <strong>1880s</strong>
-    <p>Camp plays a major role in football's rule development.</p>
-  </div>
-
-  <div class="timeline-item">
-    <strong>1925</strong>
-    <p>Walter Camp dies in New Haven, Connecticut.</p>
-  </div>
-</section>
-
-<section id="sources" class="sources">
-  <div class="kicker">05 · RESEARCH</div>
-  <h2>Bibliography</h2>
-
-  <h3>Primary Sources</h3>
-  <p>1. Add your first primary source citation.</p>
-  <p>2. Add your second primary source citation.</p>
-
-  <h3>Secondary Sources</h3>
-  <p>1. Add your first secondary source citation.</p>
-  <p>2. Add your second secondary source citation.</p>
-  <p>3. Add your third secondary source citation.</p>
-  <p>4. Add your fourth secondary source citation.</p>
-</section>
-
-</main>
-
-<footer>
-  WALTER CAMP · NATIONAL HISTORY DAY 2027
-  <br>
-  Innovation in History: Impact, Influence, Change
-</footer>
-
-</body>
-</html>
